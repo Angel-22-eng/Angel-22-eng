@@ -2,7 +2,7 @@
 
 💻 **Software Developer | Web Developer | Systems Developer**
 
-I'm a **Desarrollo de Sistemas de Información** student from **Huaral, Perú** 🇵🇪, passionate about technology, programming, innovation and digital solutions.
+I'm a **Desarrollo de Sistemas de Información** student from **Huaral, Perú**, passionate about technology, programming, innovation and digital solutions.
 
 I specialize in designing, developing and implementing technological solutions for businesses, educational institutions and organizations.
 
